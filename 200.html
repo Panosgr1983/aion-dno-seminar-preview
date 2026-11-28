@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ΠΡΟΕΠΙΣΚΟΠΗΣΗ — Αφίσες σεμιναρίου | Διά Λόγου Νόησις</title>
+<meta name="robots" content="noindex,nofollow">
+<style>
+:root{
+  --ink:#0E1B1A; --paper:#FBFAF7; --accent:#6B46C1; --accent2:#9F7AEA;
+  --soft:#F3F0EC; --line:rgba(14,27,26,.12);
+  --disp:"Fraunces",Georgia,serif; --body:"Inter",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body),system-ui,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{width:min(1100px,92vw);margin-inline:auto}
+.banner{background:var(--ink);color:var(--paper);padding:12px 0;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;text-align:center}
+.banner b{color:var(--accent2)}
+header{padding:26px 0;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.brand{font-family:var(--disp);font-size:1.15rem}
+header .note{font-size:.8rem;color:rgba(14,27,26,.55)}
+
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,68px);align-items:center;padding:clamp(48px,7vw,90px) 0}
+.eyebrow{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);font-weight:500;display:block;margin-bottom:18px}
+h1{font-family:var(--disp);font-size:clamp(2.2rem,4.6vw,3.6rem);line-height:1.05;letter-spacing:-.025em;margin:0 0 18px;font-weight:400;text-wrap:balance}
+.lead{font-size:1.02rem;color:rgba(14,27,26,.72);max-width:50ch;margin-bottom:24px}
+.it{font-family:var(--disp);font-style:italic}
+
+/* ── SLIDESHOW ── */
+.slideshow{position:relative;width:100%;max-width:420px;margin-inline:auto;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:0 2px 6px rgba(11,16,32,.06),0 24px 56px -24px rgba(11,16,32,.38);background:var(--soft)}
+.slideshow .frame{position:relative;aspect-ratio:2/3;width:100%}
+.slideshow img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1600ms ease-in-out}
+.slideshow img.on{opacity:1}
+.dots{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:7px;z-index:2;padding:8px 12px;border-radius:999px;background:rgba(14,27,26,.55);backdrop-filter:blur(8px)}
+.dots button{width:8px;height:8px;border:0;padding:0;border-radius:999px;background:rgba(255,255,255,.45);cursor:pointer;transition:width .3s,background .3s}
+.dots button.on{width:24px;background:#fff}
+.dots button:hover{background:rgba(255,255,255,.9)}
+
+.btn{display:inline-flex;align-items:center;gap:.5em;padding:.9em 1.8em;border-radius:999px;font-size:.92rem;font-weight:500;text-decoration:none;transition:transform .3s,box-shadow .3s}
+.btn-solid{background:var(--accent);color:#fff;box-shadow:0 1px 2px rgba(0,0,0,.08),0 10px 24px -12px rgba(14,27,26,.6)}
+.btn-solid:hover{transform:translateY(-2px);box-shadow:0 2px 4px rgba(0,0,0,.1),0 18px 34px -16px rgba(14,27,26,.7)}
+
+.facts{border-top:1px solid var(--line);padding-top:26px}
+.facts .row{display:flex;gap:14px;align-items:baseline;padding:9px 0;font-size:.93rem}
+.facts .k{min-width:120px;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent2);font-weight:500}
+.facts .v{color:rgba(14,27,26,.82)}
+
+.tip{margin-top:34px;padding:16px 20px;border-radius:12px;background:var(--soft);border:1px solid var(--line);font-size:.86rem;color:rgba(14,27,26,.7)}
+.tip b{color:var(--ink)}
+
+footer{padding:30px 0;border-top:1px solid var(--line);font-size:.78rem;color:rgba(14,27,26,.5);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media(max-width:860px){
+  .hero{grid-template-columns:1fr;gap:28px}
+  .slideshow{order:-1;max-width:320px}
+}
+@media(prefers-reduced-motion:reduce){
+  .slideshow img{transition:none}
+  .btn{transition:none}
+}
+</style>
+</head>
+<body>
+
+<div class="banner">Προεπισκόπηση μόνο · <b>δεν είναι το live site</b></div>
+
+<div class="wrap">
+  <header>
+    <span class="brand">Διά Λόγου Νόησις</span>
+    <span class="note">Σελίδα: /seminaria — δοκιμή εναλλαγής αφισών</span>
+  </header>
+
+  <section class="hero">
+    <div>
+      <span class="eyebrow">Γονέας στην Πράξη</span>
+      <h1>Ένα βιωματικό σεμινάριο για τη <span class="it">συνειδητή γονεϊκότητα</span></h1>
+      <p class="lead">Επικοινωνία, όρια με σεβασμό, διαχείριση συναισθημάτων και αυτονομία. Διαδικτυακά μέσω Zoom.</p>
+
+      <div class="facts">
+        <div class="row"><span class="k">Ημερομηνία</span><span class="v">Σάββατο 6 Φεβρουαρίου 2027</span></div>
+        <div class="row"><span class="k">Ώρα</span><span class="v">17:00 – 19:00</span></div>
+        <div class="row"><span class="k">Συμμετοχή</span><span class="v">35€</span></div>
+        <div class="row"><span class="k">Εισηγήτρια</span><span class="v">Ευδοκία Τίντζη Σαββιδάκη</span></div>
+        <div class="row"><span class="k">Τηλέφωνα</span><span class="v">694 706 9309 · 697 472 9784</span></div>
+      </div>
+
+      <p style="margin-top:28px">
+        <a class="btn btn-solid" href="#">Κλείστε θέση</a>
+      </p>
+
+      <div class="tip">
+        <b>Τι βλέπεις εδώ:</b> τις τρεις αφίσες να εναλλάσσονται με απαλό fade κάθε 5 δευτερόλεπτα. Πάτησε τις κουκκίδες για χειροκίνητη αλλαγή.
+      </div>
+    </div>
+
+    <div class="slideshow" id="ss">
+      <div class="frame">
+        <img src="img/poster-1.jpg" alt="Αφίσα σεμιναρίου Γονέας στην Πράξη — 1" class="on">
+        <img src="img/poster-2.jpg" alt="Αφίσα σεμιναρίου Γονέας στην Πράξη — 2">
+        <img src="img/poster-3.jpg" alt="Αφίσα σεμιναρίου Γονέας στην Πράξη — 3">
+      </div>
+      <div class="dots" id="dots"></div>
+    </div>
+  </section>
+
+  <footer>
+    <span>Προεπισκόπηση · AION Web Solutions</span>
+    <span>Δεν έχει ανέβει σε live domain</span>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var ss = document.getElementById('ss');
+  if (!ss) return;
+  var imgs = [].slice.call(ss.querySelectorAll('.frame img'));
+  var dotsWrap = document.getElementById('dots');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var index = 0, timer = null;
+
+  imgs.forEach(function(_, i){
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('aria-label', 'Αφίσα ' + (i+1));
+    b.addEventListener('click', function(){ go(i); restart(); });
+    dotsWrap.appendChild(b);
+  });
+
+  function render(){
+    imgs.forEach(function(img, i){ img.classList.toggle('on', i === index); });
+    [].slice.call(dotsWrap.children).forEach(function(d, i){ d.classList.toggle('on', i === index); });
+  }
+  function go(n){ index = (n + imgs.length) % imgs.length; render(); }
+  function start(){
+    if (reduce || imgs.length < 2) return;
+    timer = setInterval(function(){
+      if (document.hidden) return;
+      go(index + 1);
+    }, 5000);
+  }
+  function restart(){ if(timer) clearInterval(timer); start(); }
+
+  // προφόρτωση
+  imgs.forEach(function(img){ var p = new Image(); p.src = img.src; });
+
+  render();
+  start();
+})();
+</script>
+</body>
+</html>
